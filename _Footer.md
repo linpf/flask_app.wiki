@@ -1,1 +1,1 @@
-[Health Regions](https://covid19canada.pythonanywhere.com/hrs_view)
+[COVID-19 in Canada](https://covid19canada.pythonanywhere.com/)
