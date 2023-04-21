@@ -8,3 +8,9 @@ cd flask_app
 pip3 install -r requirements.txt
 ```
 
+# Usage
+
+```
+start_app
+```
+
