@@ -1,6 +1,6 @@
 Welcome to the flask_app wiki!
 
-* Installation 
+# Installation 
 
 ```
 git clone --recursive https://github.com/linpf/flask_app
